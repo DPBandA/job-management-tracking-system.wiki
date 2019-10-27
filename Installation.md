@@ -2,7 +2,7 @@ This outlines the installation procedure for Job Management & Tracking System (J
 
 ## Getting started
 
-[[here|Installation#contributingg]]
+[releases][]
 
 ## Contributing
 
