@@ -2,7 +2,7 @@ This outlines the installation procedure for Job Management & Tracking System (J
 
 ## Getting started
 
-[releases][]
+[releases][https://github.com/DPBandA/job-management-tracking-system/releases/latest]
 
 ## Contributing
 
