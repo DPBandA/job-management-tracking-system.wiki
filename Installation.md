@@ -2,7 +2,7 @@ This outlines the installation procedure for Job Management & Tracking System (J
 
 ## Getting started
 
-[releases][https://github.com/DPBandA/job-management-tracking-system/releases/latest]
+You may download the latest release [latest release](https://github.com/DPBandA/job-management-tracking-system/releases/latest) or any other release of the JMTS.
 
 ## Contributing
 
