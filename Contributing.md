@@ -1,1 +1,0 @@
-Let us know if you wish to contribute to the development of the JMTS.
