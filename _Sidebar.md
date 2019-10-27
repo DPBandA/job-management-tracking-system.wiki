@@ -1,2 +1,2 @@
-* [Home]
-* [Installation]
+* [[Home]]
+* [[Installation]]
