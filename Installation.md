@@ -2,6 +2,8 @@ This outlines the installation procedure for Job Management & Tracking System (J
 
 ## Getting started
 
+The ...
+
 You may download the latest release [latest release](https://github.com/DPBandA/job-management-tracking-system/releases/latest) or any other release of the JMTS.
 
 ## Glassfish Server Installation and Configuration
