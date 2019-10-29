@@ -13,8 +13,9 @@ Following are instructions for installing the MySQL Community Server, the Glassf
 
 After downloading a suitable installer or ZIP archive, the MySQL server should be installed with the most optimal configuration settings as given [here](https://dev.mysql.com/doc/mysql-installation-excerpt/5.5/en/windows-installation.html). The server should be installed as Windows service where the default service name will be mysqld.
 
-## Glassfish Server Installation and Configuration
+## Glassfish Server Installation
 
+The Glassfish application server should be installed in accordance with the instructions given [here](https://docs.oracle.com/cd/E26576_01/doc.312/e24935/installing.htm#GSING00006).
 
 
 ![Glassfish admin login](https://raw.githubusercontent.com/DPBandA/job-management-tracking-system/master/docs/image/glassfish%20login.png)
