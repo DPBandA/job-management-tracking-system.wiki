@@ -5,7 +5,7 @@ This outlines the installation procedure for Job Management & Tracking System (J
 The following are required for the installation of the JMTS:
 - The MySQL Community Server v5.5.x that can be obtained [here](https://dev.mysql.com/downloads/mysql/).
 - The Glassfish v3.1.2.2 application server that can be downloaded from [here](https://www.oracle.com/java/technologies/ogs-v3122-downloads.html).
-- The latest release of the JMTS that can be obtained [here](https://github.com/DPBandA/job-management-tracking-system/releases/latest) as WAR archive file.
+- The latest release of the JMTS that can be obtained [here](https://github.com/DPBandA/job-management-tracking-system/releases/latest) as a WAR archive file.
 
 Following are instructions for installing the MySQL Community Server, the Glassfish application server and finally the JMTS.
 
@@ -13,7 +13,7 @@ Following are instructions for installing the MySQL Community Server, the Glassf
 
 After downloading a suitable installer or ZIP archive, the MySQL server should be installed with the most optimal configuration settings as given [here](https://dev.mysql.com/doc/mysql-installation-excerpt/5.5/en/windows-installation.html). The server should be installed as a Windows service where the default service name will be MySQL55.
 
-The database schemas required by the JMTS must be imported or created before the Glassfish application server can be configured. These database schemas can be provided by a developer of the JMTS.
+The database schemas required by the JMTS must be imported or created before the Glassfish application server can be configured. These database schemas can be provided by a database administrator or software developer of the JMTS.
 
 ## Glassfish Server Installation
 
@@ -26,6 +26,10 @@ In order to activate remote and secure access to the administration console, the
 
 ![Administrator password](https://raw.githubusercontent.com/DPBandA/job-management-tracking-system/master/docs/image/admin%20password.png)
 **Figure 2**
+
+#### Database Resources
+
+![JDBC connection pools and resources](https://raw.githubusercontent.com/DPBandA/job-management-tracking-system/master/docs/image/connection%20resources%20and%20pools.png)
 
 ## JMTS Installation
 
