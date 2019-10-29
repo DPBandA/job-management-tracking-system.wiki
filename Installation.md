@@ -15,8 +15,7 @@ After downloading a suitable installer or ZIP archive, the MySQL server should b
 
 ## Glassfish Server Installation
 
-The Glassfish application server should be installed from a ZIP archive in accordance with the instructions given [here](https://docs.oracle.com/cd/E26576_01/doc.312/e24935/installing.htm#GSING00006). After installation, the administration console can be accessed at http://localhost:4848.
-
+The Glassfish application server should be installed from a ZIP archive in accordance with the instructions given [here](https://docs.oracle.com/cd/E26576_01/doc.312/e24935/installing.htm#GSING00006). After installation, the administration console can be accessed at http://localhost:4848 as shown in Figure 1.2. The user name admin and blank password should be entered by default.
 
 ![Glassfish admin login](https://raw.githubusercontent.com/DPBandA/job-management-tracking-system/master/docs/image/glassfish%20login.png)
 **Figure 1.2**
