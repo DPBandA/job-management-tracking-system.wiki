@@ -20,16 +20,22 @@ The database schemas required by the JMTS must be imported or created before the
 The Glassfish application server should be installed from a ZIP archive in accordance with the instructions given [here](https://docs.oracle.com/cd/E26576_01/doc.312/e24935/installing.htm#GSING00006). After installation, the administration console can be accessed at http://localhost:4848 as shown in **Figure 1**. The user name admin and no password should be entered by default.
 
 ![Glassfish admin login](https://raw.githubusercontent.com/DPBandA/job-management-tracking-system/master/docs/image/glassfish%20login.png)
-**Figure 1**
+
+**Figure 1 - Glassfish Server Administration Console login**
 
 In order to activate remote and secure access to the administration console, the administrator password must be set as shown in **Figure 2** below:
 
 ![Administrator password](https://raw.githubusercontent.com/DPBandA/job-management-tracking-system/master/docs/image/admin%20password.png)
-**Figure 2**
 
-#### Database Resources
+**Figure 2 - Setting the administrator password**
+
+### Database Resources
+
+Java Database Connectivity (JDBC) connection pools must be created as seen below although the actual names may differ. However, JDBC resources with the JNDI names of 'jdbc/__JMTSPool' and 'jdbc/__ACCPACDBPool' for MySQL server and Microsoft SQL Server must be created. A JMTS database administrator or software developer can assist with this.
 
 ![JDBC connection pools and resources](https://raw.githubusercontent.com/DPBandA/job-management-tracking-system/master/docs/image/connection%20resources%20and%20pools.png)
+
+**Figure 3**
 
 ## JMTS Installation
 
