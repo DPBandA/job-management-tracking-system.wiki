@@ -37,6 +37,10 @@ Java Database Connectivity (JDBC) connection pools must be created as shown in *
 
 **Figure 3 - JDBC connection pools and resources**
 
+### Performance Tuning
+
+The performance of the Glassfish server can be tuned by following the procedure given [here](https://docs.oracle.com/cd/E18930_01/html/821-2431/index.html). However...
+
 ## JMTS Installation
 
 ## Conclusion
