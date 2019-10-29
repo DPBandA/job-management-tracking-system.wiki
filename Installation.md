@@ -31,11 +31,11 @@ In order to activate remote and secure access to the administration console, the
 
 ### Database Resources
 
-Java Database Connectivity (JDBC) connection pools must be created as seen below although the actual names may differ. However, JDBC resources with the JNDI names of 'jdbc/__JMTSPool' and 'jdbc/__ACCPACDBPool' for MySQL server and Microsoft SQL Server must be created. A JMTS database administrator or software developer can assist with this.
+Java Database Connectivity (JDBC) connection pools must be created as shown in **Figure 3** below although the actual names may differ. However, JDBC resources with the JNDI names of 'jdbc/__JMTSPool' and 'jdbc/__ACCPACDBPool' for MySQL server and Microsoft SQL Server must be created. A JMTS database administrator or software developer can assist with this.
 
 ![JDBC connection pools and resources](https://raw.githubusercontent.com/DPBandA/job-management-tracking-system/master/docs/image/connection%20resources%20and%20pools.png)
 
-**Figure 3**
+**Figure 3 - JDBC connection pools and resources**
 
 ## JMTS Installation
 
