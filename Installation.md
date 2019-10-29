@@ -13,12 +13,19 @@ Following are instructions for installing the MySQL Community Server, the Glassf
 
 After downloading a suitable installer or ZIP archive, the MySQL server should be installed with the most optimal configuration settings as given [here](https://dev.mysql.com/doc/mysql-installation-excerpt/5.5/en/windows-installation.html). The server should be installed as a Windows service where the default service name will be MySQL55.
 
+The database schemas required by the JMTS must be imported or created before the Glassfish application server can be configured. These database schemas can be provided by a developer of the JMTS.
+
 ## Glassfish Server Installation
 
-The Glassfish application server should be installed from a ZIP archive in accordance with the instructions given [here](https://docs.oracle.com/cd/E26576_01/doc.312/e24935/installing.htm#GSING00006). After installation, the administration console can be accessed at http://localhost:4848 as shown in Figure 1.2. The user name admin and no password should be entered by default.
+The Glassfish application server should be installed from a ZIP archive in accordance with the instructions given [here](https://docs.oracle.com/cd/E26576_01/doc.312/e24935/installing.htm#GSING00006). After installation, the administration console can be accessed at http://localhost:4848 as shown in **Figure 1**. The user name admin and no password should be entered by default.
 
 ![Glassfish admin login](https://raw.githubusercontent.com/DPBandA/job-management-tracking-system/master/docs/image/glassfish%20login.png)
-**Figure 1.2**
+**Figure 1**
+
+In order to activate remote and secure access to the administration console, the administrator password must be set as shown in **Figure 2** below:
+
+![Administrator password](https://raw.githubusercontent.com/DPBandA/job-management-tracking-system/master/docs/image/admin%20password.png)
+**Figure 2**
 
 ## JMTS Installation
 
