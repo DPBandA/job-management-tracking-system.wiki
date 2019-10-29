@@ -1,9 +1,10 @@
-This outlines the installation procedure for Job Management & Tracking System (JMTS).
+This outlines the installation procedure for Job Management & Tracking System (JMTS). Currently, only instructions for the Windows operating system are included.
 
 ## Getting started
 
 The following are required for the installation of the JMTS:
 - The latest release of the JMTS that can be obtained [here](https://github.com/DPBandA/job-management-tracking-system/releases/latest).
+- The Glassfish v3.1.2.2 that can be downloaded from [here](https://www.oracle.com/java/technologies/ogs-v3122-downloads.html).
 
 You may download the latest release [latest release](https://github.com/DPBandA/job-management-tracking-system/releases/latest) or any other release of the JMTS.
 
