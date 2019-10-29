@@ -5,7 +5,7 @@ This outlines the installation procedure for Job Management & Tracking System (J
 The following are required for the installation of the JMTS:
 - The MySQL Community Server v5.5.x that can be obtained [here](https://dev.mysql.com/downloads/mysql/).
 - The Glassfish v3.1.2.2 application server that can be downloaded from [here](https://www.oracle.com/java/technologies/ogs-v3122-downloads.html).
-- The latest release of the JMTS that can be obtained [here](https://github.com/DPBandA/job-management-tracking-system/releases/latest).
+- The latest release of the JMTS that can be obtained [here](https://github.com/DPBandA/job-management-tracking-system/releases/latest) as WAR archive file.
 
 Following are instructions for installing the MySQL Community Server, the Glassfish application server and finally the JMTS.
 
@@ -15,10 +15,11 @@ After downloading a suitable installer or ZIP archive, the MySQL server should b
 
 ## Glassfish Server Installation
 
-The Glassfish application server should be installed in accordance with the instructions given [here](https://docs.oracle.com/cd/E26576_01/doc.312/e24935/installing.htm#GSING00006).
+The Glassfish application server should be installed from a ZIP archive in accordance with the instructions given [here](https://docs.oracle.com/cd/E26576_01/doc.312/e24935/installing.htm#GSING00006).
 
 
 ![Glassfish admin login](https://raw.githubusercontent.com/DPBandA/job-management-tracking-system/master/docs/image/glassfish%20login.png)
+**Figure 1.2**
 
 ## JMTS Installation
 
