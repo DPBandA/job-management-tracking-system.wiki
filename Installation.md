@@ -1,4 +1,4 @@
-This outlines the installation procedure for Job Management & Tracking System (JMTS). Currently, only instructions for the Windows operating system are included.
+This outlines the installation procedure for the Job Management & Tracking System (JMTS). Currently, only instructions for the Windows operating system are included.
 
 ## Getting started
 
