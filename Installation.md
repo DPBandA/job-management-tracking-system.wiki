@@ -13,7 +13,7 @@ Following are instructions for installing the MySQL Community Server, the Glassf
 
 After downloading a suitable installer or ZIP archive, the MySQL server should be installed with the most optimal configuration settings as given [here](https://dev.mysql.com/doc/mysql-installation-excerpt/5.5/en/windows-installation.html). The server should be installed as a Windows service where the default service name will be MySQL55.
 
-The database schemas required by the JMTS must be imported or created before the Glassfish application server can be configured. These database schemas can be provided by a database administrator or software developer of the JMTS.
+The database schemas required by the JMTS must be imported or created before the Glassfish application server can be configured. These database schemas can be provided by a database administrator or a software developer of the JMTS.
 
 ## Glassfish Server Installation
 
