@@ -46,5 +46,9 @@ The performance of the Glassfish server can be tuned by following the procedure 
 **Figure 4 - Performance Tuning**
 
 ## JMTS Installation
+Finally, the JMTS can be deployed by uploading the WAR archive using the "Deploy..." button as shown in **Figure 5** below:
 
+![JMTS installation](https://raw.githubusercontent.com/DPBandA/job-management-tracking-system/master/docs/image/jmts%20installation.png)
+
+Detailed instructions on how to deploy a sample application can be found [here](https://docs.oracle.com/cd/E18930_01/html/821-2432/geyvr.html). The JMTS WAR archive should be located where it was downloaded and the configuration settings in the deployment screen changed necessary.
 ## Conclusion
