@@ -31,6 +31,8 @@ In order to activate remote and secure access to the administration console, the
 
 ### Database Resources
 
+The Java Database Connectivity (JDBC) driver files for the MS SQL and MySQL database servers are required before database resources can be configured. The MS Server database driver can be downloaded [here](https://github.com/DPBandA/job-management-tracking-system/blob/master/doc/database/jtds-1.2.5.jar?raw=true). The MySQL server database driver file can be downloaded [here](https://github.com/DPBandA/job-management-tracking-system/blob/master/doc/database/mysql-connector-java-5.1.45-bin.jar?raw=true). These files should be copied to the "<Glassfish installation folder>\glassfish3\glassfish\lib". The Glassfish server should then be restarted.
+
 Java Database Connectivity (JDBC) connection pools must be created as shown in **Figure 3** below although the actual names may differ. However, JDBC resources with the JNDI names of 'jdbc/__JMTSPool' and 'jdbc/__ACCPACDBPool' for MySQL server and Microsoft SQL Server respectively must be created. A JMTS database administrator or software developer can assist with this.
 
 ![JDBC connection pools and resources](https://raw.githubusercontent.com/DPBandA/job-management-tracking-system/master/doc/image/connection%20resources%20and%20pools.png)
