@@ -19,7 +19,7 @@ The database schemas required by the JMTS must be imported or created before the
 
 The Glassfish application server should be installed from a ZIP archive in accordance with the instructions given [here](https://docs.oracle.com/cd/E26576_01/doc.312/e24935/installing.htm#GSING00006). After installation, the administration console can be accessed at http://localhost:4848 as shown in **Figure 1**. The user name admin and no password should be entered by default.
 
-![Glassfish admin login](doc/image/glassfish%20login.png)
+![Glassfish admin login](https://github.com/DPBandA/job-management-tracking-system/wiki/doc/image/glassfish%20login.png)
 
 **Figure 1 - Glassfish Server Administration Console login**
 
