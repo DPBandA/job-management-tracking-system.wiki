@@ -1,2 +1,2 @@
 # Introduction
-The JMTS Wiki.
+Welcome to the JMTS Wiki...
