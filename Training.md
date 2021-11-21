@@ -25,7 +25,7 @@ A. Never. The JMTS is in the maintenance phase of the software development lifec
 
 Q. Who owns the JMTS?
 
-A. The JMTS is licensed as an Open Source software to D P Bennett & Associates Limited. However, the source code is publicly available to be downloaded, cloned and forked. The license can be viewed [here](https://github.com/DPBandA/job-management-tracking-system/blob/master/LICENSE).
+A. The JMTS is licensed as an Open Source software to D P Bennett & Associates Limited. However, the source code is publicly available to be copied and modified. The license can be viewed [here](https://github.com/DPBandA/job-management-tracking-system/blob/master/LICENSE).
 
 # Contribution to Development
 You may contribute to the development of the JMTS on GitHub in the following areas:
