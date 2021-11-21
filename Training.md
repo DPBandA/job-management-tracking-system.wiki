@@ -3,20 +3,32 @@
 The Job Management and Tracking System (JMTS) is a web based enterprise application that is used to facilitate the processes of recording, editing, viewing, reporting and tracking requisite data for any job undertaken by an organization.  
 
 ## How is the JMTS developed?
-The JMTS is developed with the following programming languages and technologies:
-* Java..
+The JMTS is developed in modules with the following programming languages and technologies:
+* Java Platform, Enterprise Edition (Java EE)
+* Web technologies: JavaScript, Hypertext Markup Language (HTML), Cascading Style Sheets (CSS)
+* Glassfish Application Server
 
 # Using the JMTS
-An Instruction Manual....
-
-## Job Entry
-## Job Tracking and Update
-## Job Costing
-## Reporting
+An Instruction Manual is provided which outlines the following:
+* Job Entry
+* Job Tracking and Update
+* Job Costing
+* Reporting
 
 # Questions & Answers
+
+Q. When will the JMTS be completed?
+
+A. Never. The JMTS is in the maintenance phase of the software development lifecycle which involves constant implementation of features, the addressing of issues and the implementation of new modules.
+
+Q. Who owns the JMTS?
+
+A. The JMTS is licensed as an Open Source software to D P Bennett & Associates Limited. However, the source code is publicly available to be downloaded, cloned and forked. See the license can be viewed [here](https://github.com/DPBandA/job-management-tracking-system/blob/master/LICENSE).
 
 # Contribution to Development
 You may contribute to the development of the JMTS in the following areas:
 * Project Management
 * User Interface Graphics Design 
+* User Acceptance and Regression Testing
+* Business Analysis
+* Programming
