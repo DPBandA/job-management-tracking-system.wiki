@@ -30,7 +30,7 @@ A. The JMTS is licensed as an Open Source software to D P Bennett & Associates L
 # Contribution to Development
 You may contribute to the development of the JMTS on GitHub in the following areas:
 * Project Management
-* User Interface Graphics Design 
+* User Interface and Experience Design 
 * User Acceptance and Regression Testing
 * Business Analysis
 * Programming
