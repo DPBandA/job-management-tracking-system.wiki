@@ -34,3 +34,8 @@ You may contribute to the development of the JMTS on GitHub in the following are
 * User Acceptance and Regression Testing
 * Business Analysis
 * Programming
+
+# Conclusion and Feedback 
+Electronic certificates of participation will be sent to all participants.
+
+The link to an online form will be sent to all participants to provide feedback on this training.
