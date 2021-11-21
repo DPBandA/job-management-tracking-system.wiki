@@ -15,6 +15,8 @@ An Instruction Manual is provided which outlines the following:
 * Job Costing
 * Reporting
 
+A demonstration will be provided after which participants will be asked to perform the above tasks with a "Training and Test" version of the JMTS. 
+
 # Questions & Answers
 
 Q. When will the JMTS be completed?
