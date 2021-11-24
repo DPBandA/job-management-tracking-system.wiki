@@ -21,7 +21,7 @@ Participants will be asked to perform the above tasks with the "live" version of
 
 Q1. When will the JMTS be completed?
 
-A1. Never. The JMTS is in the maintenance phase of the software development lifecycle which involves constant implementation of features, the addressing of issues and the implementation of new modules.
+A1. Never. The JMTS is in the maintenance phase of the software lifecycle which involves constant implementation of features, the addressing of issues and the implementation of new modules.
 
 Q2. Who owns the JMTS?
 
