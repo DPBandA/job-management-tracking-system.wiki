@@ -15,7 +15,7 @@ An Instruction Manual is provided which outlines the following:
 * Job Costing
 * Reporting
 
-A demonstration will be provided after which participants will be asked to perform the above tasks with a "Training and Test" version of the JMTS. 
+Participants will be asked to perform the above tasks with the "live" version of the JMTS. Real or fake jobs can be entered for practice and to develop confidence in using the system. Fake jobs will not negatively affect the system and they can be cancelled at any time. 
 
 # Questions & Answers
 
@@ -33,6 +33,7 @@ You may contribute to the development of the JMTS on GitHub in the following are
 * User Interface and Experience Design 
 * User Acceptance and Regression Testing
 * Business Analysis
+* Documentation
 * Programming
 
 # Conclusion and Feedback 
