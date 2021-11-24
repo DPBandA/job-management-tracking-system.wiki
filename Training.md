@@ -19,13 +19,13 @@ Participants will be asked to perform the above tasks with the "live" version of
 
 # Questions & Answers
 
-Q. When will the JMTS be completed?
+Q1. When will the JMTS be completed?
 
-A. Never. The JMTS is in the maintenance phase of the software development lifecycle which involves constant implementation of features, the addressing of issues and the implementation of new modules.
+A1. Never. The JMTS is in the maintenance phase of the software development lifecycle which involves constant implementation of features, the addressing of issues and the implementation of new modules.
 
-Q. Who owns the JMTS?
+Q2. Who owns the JMTS?
 
-A. The JMTS is licensed as an Open Source software to D P Bennett & Associates Limited. However, the source code is publicly available to be copied and modified. The license can be viewed [here](https://github.com/DPBandA/job-management-tracking-system/blob/master/LICENSE).
+A2. The JMTS is licensed as an Open Source software to D P Bennett & Associates Limited. However, the source code is publicly available to be copied and modified. The license can be viewed [here](https://github.com/DPBandA/job-management-tracking-system/blob/master/LICENSE).
 
 # Contribution to Development
 You may contribute to the development of the JMTS on GitHub in the following areas:
