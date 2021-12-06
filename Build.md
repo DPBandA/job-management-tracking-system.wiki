@@ -3,4 +3,7 @@ Module are to be built in the following order:
 1. Business Entity Library
 2. System Management Library
 3. System Management
-4. 
+4. Human Resource Management Library
+5. Human Resource Management
+6. Financial Management Library
+7. Financial Management
