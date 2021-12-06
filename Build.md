@@ -7,3 +7,9 @@ Module are to be built in the following order:
 5. Human Resource Management
 6. Financial Management Library
 7. Financial Management
+8. Client Management Library
+9. Client Management
+10. Report Management Library
+11. Report Management
+12. Legal Office Library
+13. Legal Office
