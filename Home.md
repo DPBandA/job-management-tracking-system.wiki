@@ -8,9 +8,9 @@
 
 [Development](https://github.com/DPBandA/job-management-tracking-system/wiki/Development)
 
-[Database Management](https://github.com/DPBandA/job-management-tracking-system/wiki/Database-Management)
-
 [Installation & Deployment](https://github.com/DPBandA/job-management-tracking-system/wiki/Installation-&-Deployment)
+
+[Database Management](https://github.com/DPBandA/job-management-tracking-system/wiki/Database-Management)
 
 [Training](https://github.com/DPBandA/job-management-tracking-system/wiki/Training)
 
