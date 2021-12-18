@@ -6,14 +6,14 @@ The Job Management and Tracking System (JMTS) is a web based enterprise applicat
 ## Required field 
 This is the term used to refer to any form field which must be filled out with data and should never be left blank. The field label for these fields are shown in bold font.
 
-## Authorised User
+## Authorized User
 This is the term used to describe an entity that is permitted to log into the JMTS with a valid username and password.
 
 ## Job
 A job refers to any official task that an individual undertakes on behalf of his/her organization.
 
 ## Job Entry 
-This is the term used to refer to a combination of data that is saved in the JMTS and represent only one job. Each job entry is uniquely identified by a specially generated code called a Job Number. However, it is possible for an authorised user to enter a Job Number in any format.
+This is the term used to refer to a combination of data that is saved in the JMTS and represent only one job. Each job entry is uniquely identified by a specially generated code called a Job Number. However, it is possible for an authorized user to enter a Job Number in any format.
 
 ## Job Sample
 A Job Sample refers to data entered into the JMTS for each sample of product(s) associated with a job.
