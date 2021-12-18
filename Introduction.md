@@ -11,5 +11,8 @@ A job refers to any official task that an individual undertakes on behalf of his
 ## Job Sample
 A Job Sample refers to data entered into the JMTS for each sample of product(s) associated with a job.
 
+## Required field 
+This is the term used to refer to any form field which must be filled out with data and should never be left blank. The field label for these fields are shown in bold font.
+
 
 
