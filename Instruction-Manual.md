@@ -59,3 +59,10 @@ _Figure 7: The Job Detail GUI with the Status & Tracking  tab selected_
 <br/>
 _Figure 8: The Job Sample Window_
 
+![The Job Costing Window](https://github.com/DPBandA/job-management-tracking-system/blob/master/doc/images/jmts/job%20costing.png?raw=true)
+<br/>
+Figure 9: The Job Costing Window
+
+![Figure 10 - Costing Component Window](https://github.com/DPBandA/job-management-tracking-system/blob/master/doc/images/jmts/cost%20component.png?raw=true)
+<br/>
+Figure 10: Costing Component Window
