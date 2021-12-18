@@ -28,3 +28,7 @@ c)	Click the ‘Ok’ button to complete the sample entry.
 8.	Click the ‘Save’ button to complete the job entry. 
 
 It is recommended that the ‘Save’ button be clicked as much as is reasonable throughout the entire data entry process before the job entry is completed.
+
+## Job Entry Figures
+
+![The Job Browser](https://github.com/DPBandA/job-management-tracking-system/blob/master/doc/images/jmts/job%20browser.png?raw=true)
