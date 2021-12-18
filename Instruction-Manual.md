@@ -9,3 +9,6 @@ A person who intends to use the the JMTS must be authenticated and become an **a
 ![Login Dialog](https://github.com/DPBandA/job-management-tracking-system/blob/master/doc/images/jmts/login%20dialog.png?raw=true)
 <br/>
 _Figure 1: Login Dialog_
+<br/>
+
+## Creating a Job
