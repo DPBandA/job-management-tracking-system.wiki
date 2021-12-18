@@ -12,4 +12,6 @@
 
 [Installation & Deployment](https://github.com/DPBandA/job-management-tracking-system/wiki/Installation-&-Deployment)
 
+[Training](https://github.com/DPBandA/job-management-tracking-system/wiki/Training)
+
 </span>
