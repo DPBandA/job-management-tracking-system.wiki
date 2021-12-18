@@ -41,4 +41,12 @@ _Figure 3: The Job Detail GUI with the General tab selected_
 
 ![The Job Detail GUI with the Services tab selected](https://github.com/DPBandA/job-management-tracking-system/blob/master/doc/images/jmts/job%20detail%20services%20tab.png?raw=true)
 <br/>
-_Figure 4 - The Job Detail GUI with the Services tab selected_
+_Figure 4: The Job Detail GUI with the Services tab selected_
+
+![The Job Detail GUI with the Samples tab selected](https://github.com/DPBandA/job-management-tracking-system/blob/master/doc/images/jmts/job%20detail%20samples%20tab.png?raw=true)
+<br/>
+_Figure 5: The Job Detail GUI with the Samples tab selected_
+
+![The Job Detail GUI with the Costing & Payment  tab selected](https://github.com/DPBandA/job-management-tracking-system/blob/master/doc/images/jmts/job%20detail%20costing%20and%20payment.png?raw=true)
+<br/>
+_Figure 6: The Job Detail GUI with the Costing & Payment  tab selected_
