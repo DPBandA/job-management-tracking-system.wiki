@@ -1,4 +1,4 @@
-# Module Build Sequence
+# Application (Module) Build Sequence
 Applications (Modules) are to be built in the following order:
 1. Business Entity Library
 2. System Management Library
