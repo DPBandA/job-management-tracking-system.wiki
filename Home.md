@@ -4,7 +4,7 @@
 
 [Introduction](https://github.com/DPBandA/job-management-tracking-system/wiki/Introduction)
 
-[Instruction Manual](https://github.com/DPBandA/job-management-tracking-system/wiki/Instruction-Manual)
+[User Guide](https://github.com/DPBandA/job-management-tracking-system/wiki/User-Guide)
 
 [Development](https://github.com/DPBandA/job-management-tracking-system/wiki/Development)
 
