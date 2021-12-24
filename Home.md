@@ -1,6 +1,6 @@
 <span align="center">
 
-## Contents
+<h2>Contents</h2>
 
 [Introduction](https://github.com/DPBandA/job-management-tracking-system/wiki/Introduction)
 
