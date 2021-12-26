@@ -17,5 +17,5 @@ Applications (Modules) are to be built in the following order:
 15. [Standards Compliance](https://github.com/DPBandA/standards-compliance/wiki)
 16. [Purchase Management Library](https://github.com/DPBandA/purchase-management-lib/wiki)
 17. [Purchase Management](https://github.com/DPBandA/purchase-management/wiki)
-18. Job Management & Tracking System Library
-19. Job Management & Tracking System
+18. [Job Management & Tracking System Library](https://github.com/DPBandA/job-management-tracking-system-lib/wiki)
+19. [Job Management & Tracking System](https://github.com/DPBandA/job-management-tracking-system-lib/wiki)
