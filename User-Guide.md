@@ -15,7 +15,7 @@ A person who intends to use the the JMTS must be authenticated and become an **a
  </tr>
 </table>
 
-## Creating a Job
+## Job Entry
 
 The following steps can be taken to create a new job:
 
