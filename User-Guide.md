@@ -35,9 +35,19 @@ It is recommended that the ‘Save’ button be clicked as much as is reasonable
 
 ## Job Entry Figures
 
-![The Job Browser](https://github.com/DPBandA/job-management-tracking-system/blob/master/doc/images/jmts/job%20browser.png?raw=true)
-<br/>
-_Figure 2: The Job Browser_
+<table border="0px hidden white">
+ <tr>
+    <td><em>Figure 2: The Job Browser</em></td>
+    <td><em>Job Browser Description</em></td>
+ </tr>
+ <tr valign="top">
+    <td><img src="https://github.com/DPBandA/job-management-tracking-system/blob/master/doc/images/jmts/job%20browser.png?raw=true" alt="Login Dialog" />
+    </td>
+    <td>
+      The Job Browser displays jobs that were found after doing a search.
+    </td>
+ </tr>
+</table>
 
 ![The Job Detail GUI with the General tab selected](https://github.com/DPBandA/job-management-tracking-system/blob/master/doc/images/jmts/job%20detail%20dialog.png?raw=true)
 <br/>
