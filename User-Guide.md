@@ -6,10 +6,13 @@ A person who intends to use the the JMTS must be authenticated and become an **a
 2.	When the Login Dialog appears, type a valid username and password then press the Login button as shown in the Figure 1 below.
 3.	A person whose login attempt is validated will be directed to their 'Home' page of the JMTS. 
 
-![Login Dialog](https://github.com/DPBandA/job-management-tracking-system/blob/master/doc/images/jmts/login%20dialog.png?raw=true)
+<div align="left">
+   <img src="https://github.com/DPBandA/job-management-tracking-system/blob/master/doc/images/jmts/login%20dialog.png?raw=true" width="300" alt="Login Dialog" />
 <br/>
+
 _Figure 1: Login Dialog_
-<br/>
+
+</div>
 
 ## Creating a Job
 
