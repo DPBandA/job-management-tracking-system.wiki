@@ -33,7 +33,7 @@ c)	Click the ‘Ok’ button to complete the sample entry.
 
 It is recommended that the ‘Save’ button be clicked as much as is reasonable throughout the entire data entry process before the job entry is completed.
 
-## Job Entry Figures
+## Job Update
 
 <table border="0px hidden white">
  <tr>
