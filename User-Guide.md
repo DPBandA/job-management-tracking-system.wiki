@@ -41,7 +41,7 @@ It is recommended that the ‘Save’ button be clicked as much as is reasonable
     <td><em>Job Browser Description</em></td>
  </tr>
  <tr valign="top">
-    <td><img src="https://github.com/DPBandA/job-management-tracking-system/blob/master/doc/images/jmts/job%20browser.png?raw=true" alt="Login Dialog" />
+    <td><img src="https://github.com/DPBandA/job-management-tracking-system/blob/master/doc/images/jmts/job%20browser.png?raw=true" alt="Login Dialog" width="400"/>
     </td>
     <td>
       The Job Browser displays jobs that were found after doing a search.
@@ -49,9 +49,19 @@ It is recommended that the ‘Save’ button be clicked as much as is reasonable
  </tr>
 </table>
 
-![The Job Detail GUI with the General tab selected](https://github.com/DPBandA/job-management-tracking-system/blob/master/doc/images/jmts/job%20detail%20dialog.png?raw=true)
-<br/>
-_Figure 3: The Job Detail GUI with the General tab selected_
+<table border="0px hidden white">
+ <tr>
+    <td><em>Figure 3: The Job Detail GUI with the General tab selected</em></td>
+    <td><em>Job Detail GUI Description</em></td>
+ </tr>
+ <tr valign="top">
+    <td><img src="https://github.com/DPBandA/job-management-tracking-system/blob/master/doc/images/jmts/job%20detail%20dialog.png?raw=true" alt="Login Dialog"/>
+    </td>
+    <td>
+      The Job Detail GUI shows the details of a job.
+    </td>
+ </tr>
+</table>
 
 ![The Job Detail GUI with the Services tab selected](https://github.com/DPBandA/job-management-tracking-system/blob/master/doc/images/jmts/job%20detail%20services%20tab.png?raw=true)
 <br/>
