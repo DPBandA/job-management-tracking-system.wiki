@@ -12,15 +12,12 @@ _Figure 1: Login Dialog_
 
 <table border="0">
  <tr>
-    <td><b style="font-size:30px">Title</b></td>
-    <td><b style="font-size:30px">Title 2</b></td>
+    <td><b style="font-size:30px">Figure 1: Login Dialog</b></td>
  </tr>
  <tr>
-    <td>Lorem ipsum ...</td>
-    <td>Lorem ipsum ...</td>
+    <td><img src="https://github.com/DPBandA/job-management-tracking-system/blob/master/doc/images/jmts/login%20dialog.png?raw=true" alt="Login Dialog" /></td>
  </tr>
 </table>
-
 
 ## Creating a Job
 
