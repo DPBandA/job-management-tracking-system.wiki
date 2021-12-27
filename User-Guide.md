@@ -63,6 +63,8 @@ _Figure 8: The Job Sample Window_
 <br/>
 Figure 9: The Job Costing Window
 
-![Figure 10 - Costing Component Window](https://github.com/DPBandA/job-management-tracking-system/blob/master/doc/images/jmts/cost%20component.png?raw=true)
+<div>
+<img src="https://github.com/DPBandA/job-management-tracking-system/blob/master/doc/images/jmts/cost%20component.png?raw=true" width="300" alt="Figure 10 - Costing Component Window" />
 <br/>
 Figure 10: Costing Component Window
+</div>
