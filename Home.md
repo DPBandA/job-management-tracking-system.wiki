@@ -10,6 +10,8 @@
 
 [Database Management](https://github.com/DPBandA/job-management-tracking-system/wiki/Database-Management)
 
+[Cloud](https://github.com/DPBandA/job-management-tracking-system/wiki/Cloud)
+
 [Training](https://github.com/DPBandA/job-management-tracking-system/wiki/Training)
 
 </span>
