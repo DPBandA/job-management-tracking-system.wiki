@@ -74,6 +74,24 @@ To install Payara Server on Ubuntu, you can follow these steps:
 
    To run Payara Server as a service on Ubuntu read this [blog post](https://blog.payara.fish/running-payara-server-as-a-service-added-support-for-systemd-on-linux). 
 
+8. **Payara Server Console Remote Access**:
+
+   To access the server remotely, Secure Admin DAS must be enabled as follows:
+
+   Use the change-admin-password command or the admin console to create non-empty passwords for admin accounts as follows:
+
+     ```bash
+      bin/asadmin change-admin-password
+     ```
+
+   Enable Secure Admin as follows:
+
+     ```bash
+      bin/asadmin enable-secure-admin
+     ```
+
+   Restart the domain and access the admin console as before.
+
 # Apache Webserver
 Install the Apache webserver using Webmin. Setup the required virtual servers. For example, create a server with Document root /var/www/html/main, Server Name srvr.dpbennett.com.jm and Port 80. However, the port for the default virtual server should be changed to say 90 so that the Glassfish/Payara application server can be run on port 80.
 
