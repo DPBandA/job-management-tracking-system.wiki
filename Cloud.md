@@ -4,7 +4,7 @@ Job Management & Tracking System (JMTS) can be hosted in the cloud with the Ubun
 SSL encryption should be configured under the Let's Encrypt tab by requesting a certificate with a renewal period of at least 3 months. Two-Factor Authentication (2FA) should be configured with Google Authenticator. The Webmin user that is logged on must also enable 2FA.
 
 # Payara Application Server
-To install Payara Server on Ubuntu, you can follow these steps. As of my last knowledge update in September 2021, these steps should work. Keep in mind that there might have been updates or changes since then.
+To install Payara Server on Ubuntu, you can follow these steps:
 
 1. **Update Packages**:
    It's always a good practice to update your package repositories before installing any new software. Open a terminal and run:
