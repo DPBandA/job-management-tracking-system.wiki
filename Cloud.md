@@ -72,7 +72,17 @@ To install Payara Server on Ubuntu, you can follow these steps:
 
 7. **Payara Server as a Service**:
 
-   To run Payara Server as a service on Ubuntu read this [blog post](https://blog.payara.fish/running-payara-server-as-a-service-added-support-for-systemd-on-linux). 
+   To run Payara Server as a service on Ubuntu read this [blog post](https://blog.payara.fish/running-payara-server-as-a-service-added-support-for-systemd-on-linux). Basically, the service can be created as follows:
+
+     ```bash
+      sudo bin/asadmin create-service --serviceuser username domain1
+     ```
+   Test the service as follow:
+
+     ```bash
+      sudo systemctl daemon-reload
+      sudo systemctl start payara_domain1.service
+     ```
 
 8. **Payara Server Console Remote Access**:
 
