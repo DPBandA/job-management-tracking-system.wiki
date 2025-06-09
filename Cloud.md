@@ -77,6 +77,15 @@ To install Payara Server on Ubuntu, you can follow these steps:
      ```bash
       sudo bin/asadmin create-service --serviceuser username domain1
      ```
+
+   Do the following to ensure the service is properly linked for boot:
+
+     ```bash
+      sudo systemctl daemon-reexec
+      sudo systemctl daemon-reload
+      sudo systemctl enable payara_domain1.service
+     ```
+
    Test the service as follow:
 
      ```bash
