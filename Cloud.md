@@ -119,51 +119,8 @@ Setup redirect in the head tag of the index.html file as follows:
 
 The Apache webserver service should be disabled if Payara will be run on port 80. 
 
-# PHP
-Install PHP with `sudo apt install php`. Install the Apache PHP module with `sudo apt install libapache2-mod-php`. Enable the PHP module with Webmin through `Apache Webserver` -> `Global configuration` -> `Configure Apache Modules`.
 # MySQL
 Install the MySQL database server with Webmin. Create a user with `User Permissions` and grant the user all permissions. Create a general purpose database. For example, create a database called dpba that can be used to store WordPress tables.
-
-# WordPress
-Prepare the web space as follows:
-## Install WordPress
-Change to your home directory and download the latest version of WordPress with the following command:
-
-`$ curl https://wordpress.org/latest.tar.gz -o wordpress.tar.gz`
-
-Next, we unpack the tarball. We can unpack it here and then move the required files and directories to
-the web root, or we can unpack it directly to the web root. We’ll do the latter by telling tar to strip the first
-directory component from the archive and specifying a target directory using the -C option. For example:
-
-`$ sudo tar -xz --strip-components=1 -C /var/www/html/main/ -f wordpress.tar.gz`
-
-## Managing Web Site Contents
-Start by creating a group called www to which we will add any users who need to be able to modify
-the web site installations, and we’ll add ourselves to that group. We can override the default umask for this
-group via the -K parameter. For example:
-
-`$ sudo groupadd -K UMASK=0002 www`
-
-`$ sudo usermod -G www dbennett`
-
-Once we log out and log back in, the group membership change will be active.
-
-Next, we’ll change the ownership and permissions of the website directory (e.g. /var/www/html/main) and any directories it contains so the www group has full access to it.
-
-`$ sudo chgrp -R www /var/www/html/main`
-
-`$ sudo chmod u+rwx,g+srwx,o+rx /var/www/html/main`
-
-Instead of the full permission string, we could have also specified octal mode 2775. On CentOS, the
-web server runs as the apache user, and on Ubuntu it runs as www-data, you will need to chown the file and
-directory as required.
-
-`$ sudo chown www-data -R /var/www/html/main`
-
-With the site content in the correct location, we can now point our web browser at website address such as dpbennett.com.jm/wp-admin/install.php. This will allow us to start the web-based installation process.
-
-## Email Server
-Install the FluentSMTP by [FluentSMTP & WPManageNinja Team](https://fluentsmtp.com/) plugin. Configure Gmail/Google Workspace API Settings by [checking the documentation](https://fluentsmtp.com/docs/connect-gmail-or-google-workspace-emails-with-fluentsmtp/) or [watching the video tutorial](https://www.youtube.com/watch?v=_d78bscNaX8) to create API keys at Google.
 
 # Install and Setup SSL
 Install certbot using the instructions found [here](https://certbot.eff.org/instructions).
@@ -187,7 +144,7 @@ Install and configure the LDAP Server using Webmin.
 
 ## Configuration
 
-Configure the server as follows:
+Configure the server as follows as an example:
 
 `Root DN for LDAP database: dc=dpbennett,dc=com,dc=jm`
 
@@ -201,7 +158,7 @@ NB: If an error message about Net::LDAP module comes up, select the link on the 
 
 In the OpenLDAP Server Configuration section in Webmin, click the Generate SSL Certificate button to secure the server with TLS.
 
-NB: May have to add the JVM option: `--add-opens=java.naming/com.sun.jndi.ldap=ALL-UNNAMED` to the Payara application server if LDAP authentication fails.
+NB: You may have to add the JVM option: `--add-opens=java.naming/com.sun.jndi.ldap=ALL-UNNAMED` to the Payara application server if LDAP authentication fails.
 
 # Firewall
 Setting up a firewall on Ubuntu can be accomplished using the built-in firewall management tool called "UFW" (Uncomplicated Firewall). UFW provides a simplified interface for managing iptables, which is the default firewall management tool for Linux systems. Here's a step-by-step guide on how to set up a basic firewall using UFW on Ubuntu:
