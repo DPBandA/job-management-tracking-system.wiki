@@ -1,3 +1,8 @@
+# Database Creation
+## Import JMTS databases with Webmin
+Create jmts, jmts3 and jmts5 databases using the MariaDB Database Server module. Select each database and import a backup database by selecting "Execute SQL" -> "Run SQL from file" -> "From uploaded file". Any displayed errors after importation may be ignored.  
+
+
 # Database Alteration and Query Examples
 To alter the data type of the COSTINGDATE field in the jobstatusandtracking table: `ALTER TABLE jobstatusandtracking MODIFY COSTINGDATE TIMESTAMP;`
 
