@@ -12,6 +12,8 @@
 
 [Cloud](https://github.com/DPBandA/job-management-tracking-system/wiki/Cloud)
 
+[Application Server Configuration](https://github.com/DPBandA/job-management-tracking-system/wiki/Application-Server-Configuration)
+
 [Training](https://github.com/DPBandA/job-management-tracking-system/wiki/Training)
 
 </span>
