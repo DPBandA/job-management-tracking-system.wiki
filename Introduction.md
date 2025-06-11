@@ -1,4 +1,4 @@
-# What is the JMTS
+# What is the JMTS?
 The Job Management and Tracking System (JMTS) is a web based enterprise application that is used to facilitate the processes of recording, editing, viewing, reporting and tracking data for any job undertaken by an organization. 
 
 # Definitions
