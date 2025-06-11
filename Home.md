@@ -6,7 +6,7 @@
 
 [Development](https://github.com/DPBandA/job-management-tracking-system/wiki/Development)
 
-[Installation & Deployment](https://github.com/DPBandA/job-management-tracking-system/wiki/Installation-&-Deployment)
+[Deployment & Configuration](https://github.com/DPBandA/job-management-tracking-system/wiki/Deployment-&-Configuration)
 
 [Database Management](https://github.com/DPBandA/job-management-tracking-system/wiki/Database-Management)
 
