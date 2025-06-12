@@ -8,9 +8,9 @@
 
 [Server Setup](https://github.com/DPBandA/job-management-tracking-system/wiki/Server-Setup)
 
-[Deployment & Configuration](https://github.com/DPBandA/job-management-tracking-system/wiki/Deployment-&-Configuration)
-
 [Database Management](https://github.com/DPBandA/job-management-tracking-system/wiki/Database-Management)
+
+[Deployment & Configuration](https://github.com/DPBandA/job-management-tracking-system/wiki/Deployment-&-Configuration)
 
 [Application Server Configuration](https://github.com/DPBandA/job-management-tracking-system/wiki/Application-Server-Configuration)
 
