@@ -24,13 +24,6 @@ password: password<br/>
 
 NB: The jtds-1.2.5.jar library is needed in the glassfish lib folder.
 
-# Wildfly Application Server Configuration
-## Change the Default Port
-See this artical [Change the Default Port in WildFly](https://en.getdocs.org/wildfly-change-default-port/#:~:text=In%20the%20WildFly%20installation%20home%20directory%2C%20standalone.xml%20can,in%20the%20following%20line%3A%20%3Csocket-binding%20name%3D%22http%22%20port%3D%22%24%20%7Bjboss.http.port%3A8080%7D%22%2F%3E)
-## Increase Heap Memory
-See this artical: [How to increase heap memory for WildFly](https://newbedev.com/how-to-increase-heap-memory-for-wildfly#:~:text=How%20to%20increase%20heap%20memory%20for%20WildFly%3F%20Just,it%20accordingly%20to%20suit%20your%20heap%20size%20needs)
-## Windows Service
-See this article: [Run Wildfly as a Windows Service](https://community.i2b2.org/wiki/display/getstarted/2.4.2.4+Run+Wildfly+as+a+Windows+Service)
 # Glassfish/Payara Application Server Configuration
 The following procedure assumes that the default 'domain1' domain is being used.
 
