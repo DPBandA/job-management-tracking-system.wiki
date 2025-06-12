@@ -10,7 +10,7 @@
 
 [Database Management](https://github.com/DPBandA/job-management-tracking-system/wiki/Database-Management)
 
-[Cloud](https://github.com/DPBandA/job-management-tracking-system/wiki/Cloud)
+[Server Setup](https://github.com/DPBandA/job-management-tracking-system/wiki/Cloud)
 
 [Application Server Configuration](https://github.com/DPBandA/job-management-tracking-system/wiki/Application-Server-Configuration)
 
