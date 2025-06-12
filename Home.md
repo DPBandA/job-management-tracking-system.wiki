@@ -10,9 +10,9 @@
 
 [Database Management](https://github.com/DPBandA/job-management-tracking-system/wiki/Database-Management)
 
-[Deployment & Configuration](https://github.com/DPBandA/job-management-tracking-system/wiki/Deployment-&-Configuration)
-
 [Application Server Configuration](https://github.com/DPBandA/job-management-tracking-system/wiki/Application-Server-Configuration)
+
+[Deployment & Configuration](https://github.com/DPBandA/job-management-tracking-system/wiki/Deployment-&-Configuration)
 
 [Training](https://github.com/DPBandA/job-management-tracking-system/wiki/Training)
 
