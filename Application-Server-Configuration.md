@@ -1,5 +1,3 @@
-# Install MySQL JDBC Driver on Wildfly
-See this article for details: [Install and Configure MySQL JDBC Driver on JBoss Wildfly](https://medium.com/@hasnat.saeed/install-and-configure-mysql-jdbc-driver-on-jboss-wildfly-e751a3be60d3)
 # JDBC Connection Pool
 This section explains how to configure a JDBC connection pool in the Glassfish/Payara application server.
 ## MySQL JDBC Connection Pool
