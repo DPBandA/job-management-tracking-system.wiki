@@ -1,5 +1,5 @@
 # System Administration
-Job Management & Tracking System (JMTS) can be hosted in the cloud with the Ubuntu operating system and managed with the [Webmin](https://webmin.com/index.html) system administration web application. Setup of Webmin on Debian based Linux operating systems such as Ubuntu can be found [here](https://webmin.com/deb.html).
+Job Management & Tracking System (JMTS) can be hosted on the Ubuntu operating system and managed with the [Webmin](https://webmin.com/index.html) system administration web application. Setup of Webmin on Debian based Linux operating systems such as Ubuntu can be found [here](https://webmin.com/deb.html).
 # Webmin Configuration
 SSL encryption should be configured under the Let's Encrypt tab by requesting a certificate with a renewal period of at least 3 months. Two-Factor Authentication (2FA) should be configured with Google Authenticator. The Webmin user that is logged on must also enable 2FA.
 
