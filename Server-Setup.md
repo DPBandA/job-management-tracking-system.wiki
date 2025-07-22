@@ -146,7 +146,7 @@ sudo keytool -importkeystore -deststorepass changeit -destkeypass changeit -dest
 - Start the Payara service
 - Configure Payara to use the keystore by navigating to Configurations-> server-config ->HTTP Service -> Network Listeners - > http-listener-2 (listener 2 is for HTTPS). Select the SSL tab and set the keystore for "admin and server". Restart Payara. NB: If the SSL tab does not show for admin-listener run the code `asadmin set configs.config.server-config.network-config.protocols.protocol.admin-listener.ssl.cert-nickname=letsencypt`
 
-Secure the Payara application server using the documentation found [here](https://docs.payara.fish/community/docs/documentation/payara-server/server-configuration/ssl-certificates.html).
+Secure the Payara application server using the documentation found [here](https://blog.payara.fish/securing-payara-server-with-custom-ssl-certificate).
 
 # LDAP Server
 Install and configure the LDAP Server using Webmin. 
