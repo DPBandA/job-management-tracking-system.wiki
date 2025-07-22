@@ -130,9 +130,18 @@ Setup SSL for a domain using the command `sudo certbot --apache`.
 ## Generate Payara Server Certificates 
 - Stop the Payara service
 - Stop the Apache server
-- Generate the certificates: sudo certbot certonly --standalone -d dpbennett.com.jm -d srvr.dpbennett.com.jm -d adassa.com.jm -d store.adassa.com.jm -d blog.adassa.com.jm -d jmts.adassa.com.jm -d consult.adassa.com.jm -d saas.adassa.com.jm
-- Convert keys to a pkcs.p12 file: sudo openssl pkcs12 -export -in /etc/letsencrypt/live/srvr.dpbennett.com.jm/fullchain.pem -inkey /etc/letsencrypt/live/srvr.dpbennett.com.jm/privkey.pem -out pkcs.p12 -name letsencrypt
-- Convert pkcs.p12 file to a keystore: sudo keytool -importkeystore -deststorepass changeit -destkeypass changeit -destkeystore letsencrypt.jks -srckeystore pkcs.p12 -srcstoretype PKCS12 -srcstorepass changeit
+- Generate the certificates: 
+```bash
+sudo certbot certonly --standalone -d dpbennett.com.jm -d srvr.dpbennett.com.jm -d adassa.com.jm -d store.adassa.com.jm -d blog.adassa.com.jm -d jmts.adassa.com.jm -d consult.adassa.com.jm -d saas.adassa.com.jm
+```
+- Convert keys to a pkcs.p12 file: 
+```bash
+sudo openssl pkcs12 -export -in /etc/letsencrypt/live/srvr.dpbennett.com.jm/fullchain.pem -inkey /etc/letsencrypt/live/srvr.dpbennett.com.jm/privkey.pem -out pkcs.p12 -name letsencrypt
+```
+- Convert pkcs.p12 file to a keystore: 
+```bash
+sudo keytool -importkeystore -deststorepass changeit -destkeypass changeit -destkeystore letsencrypt.jks -srckeystore pkcs.p12 -srcstoretype PKCS12 -srcstorepass changeit
+```
 - Copy the keytore to $PAYARA_HOME/glassfish/domains/domain1/config.
 - Start the Payara service
 - Configure Payara to use the keystore by navigating to Configurations-> server-config ->HTTP Service -> Network Listeners - > http-listener-2 (listener 2 is for HTTPS). Select the SSL tab and set the keystore for "admin and server". Restart Payara. NB: If the SSL tab does not show for admin-listener run the code `asadmin set configs.config.server-config.network-config.protocols.protocol.admin-listener.ssl.cert-nickname=letsencypt`
