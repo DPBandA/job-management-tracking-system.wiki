@@ -1,3 +1,5 @@
+# Database Driver
+Upload the MySQL driver file (eg. mysql-connector-java-8.0.27.jar) to {PAYARA-HOME}/glassfish/lib directory. Restart the Payara server.
 # Database Creation
 ## Import JMTS databases with Webmin
 Create jmts, jmts3 and jmts5 databases using the MariaDB Database Server module. Select each database and import a backup database by selecting "Execute SQL" -> "Run SQL from file" -> "From uploaded file". Any displayed errors after importation may be ignored.  
