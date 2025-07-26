@@ -65,7 +65,7 @@ To install Payara Server on Ubuntu, you can follow these steps:
    You can access the Payara Server Admin Console by opening a web browser and entering the following URL:
 
    ```
-   http://localhost:4848
+   http://example.com.jm:4848
    ```
 
    You can log in using the admin credentials you provided during domain creation.
@@ -112,7 +112,7 @@ To install Payara Server on Ubuntu, you can follow these steps:
    Restart the domain and access the admin console as before.
 
 # Apache Webserver
-Install the Apache webserver using Webmin. Setup the required virtual servers. For example, create a server with Document root /var/www/html/main, Server Name srvr.dpbennett.com.jm and Port 80. However, the port for the default virtual server should be changed to say 90 so that the Glassfish/Payara application server can be run on port 80.
+Install the Apache webserver using Webmin. Setup the required virtual servers. For example, create a server with Document root /var/www/html/main, Server Name example.com and Port 80. However, the port for the default virtual server should be changed to say 90 so that the Glassfish/Payara application server can be run on port 80.
 
 Setup redirect in the head tag of the index.html file as follows: 
 `<meta http-equiv="refresh" content="5;url=destination_page.html">`
@@ -132,11 +132,11 @@ Setup SSL for a domain using the command `sudo certbot --apache`.
 - Stop the Apache server
 - Generate the certificates: 
 ```bash
-sudo certbot certonly --standalone -d dpbennett.com.jm -d srvr.dpbennett.com.jm -d adassa.com.jm -d store.adassa.com.jm -d blog.adassa.com.jm -d jmts.adassa.com.jm -d consult.adassa.com.jm -d saas.adassa.com.jm
+sudo certbot certonly --standalone -d example.com.jm
 ```
 - Convert keys to a pkcs.p12 file: 
 ```bash
-sudo openssl pkcs12 -export -in /etc/letsencrypt/live/srvr.dpbennett.com.jm/fullchain.pem -inkey /etc/letsencrypt/live/srvr.dpbennett.com.jm/privkey.pem -out pkcs.p12 -name letsencrypt
+sudo openssl pkcs12 -export -in /etc/letsencrypt/live/example.com.jm/fullchain.pem -inkey /etc/letsencrypt/live/example.com.jm/privkey.pem -out pkcs.p12 -name letsencrypt
 ```
 - Convert pkcs.p12 file to a keystore: 
 ```bash
@@ -155,13 +155,13 @@ Install and configure the LDAP Server using Webmin.
 
 Configure the server as follows as an example:
 
-`Root DN for LDAP database: dc=dpbennett,dc=com,dc=jm`
+`Root DN for LDAP database: dc=example,dc=com,dc=jm`
 
-`Administration login DN: cn=admin,dc=dpbennett,dc=com,dc=jm`
+`Administration login DN: cn=admin,dc=example,dc=com,dc=jm`
 
 The adminstrator password should be changed as necessary. Apply the changes when done.
 
-Create a tree with the distinguished name `dc=dpbennett,dc=com,dc=jm`. Apply the changes when done.
+Create a tree with the distinguished name `dc=example,dc=com,dc=jm`. Apply the changes when done.
 
 NB: If an error message about Net::LDAP module comes up, select the link on the page to automatically install the module.
 
