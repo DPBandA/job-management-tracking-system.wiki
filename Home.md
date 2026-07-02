@@ -14,7 +14,7 @@
 
 [Deployment & Configuration](https://github.com/DPBandA/job-management-tracking-system/wiki/Deployment-&-Configuration)
 
-[Payara Server Activation](https://github.com/DPBandA/job-management-tracking-system/wiki/Glassfish-(Payara)-Windows-Services)
+[Payara Server Activation](https://github.com/DPBandA/job-management-tracking-system/wiki/Troubleshooting-a-failed-Payara-Server-5-activation)
 
 [Windows Services](https://github.com/DPBandA/job-management-tracking-system/wiki/Glassfish-(Payara)-Windows-Services)
 
