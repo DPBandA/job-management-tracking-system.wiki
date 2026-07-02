@@ -1,4 +1,4 @@
-Since Payara 5 is **stopped**, undeploy by editing the domain config, or start it briefly in a safe state.
+If a Payara instance fails to start follow the following steps:
 
 Best/safest first: **backup the domain**.
 
