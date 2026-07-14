@@ -20,7 +20,7 @@
 
 [Windows Services](https://github.com/DPBandA/job-management-tracking-system/wiki/Glassfish-(Payara)-Windows-Services)
 
-[Developer Handbook](https://github.com/DPBandA/job-management-tracking-system/wiki/Training)
+[Developer Handbook](https://github.com/DPBandA/job-management-tracking-system/wiki/JMTS-Developer-Handbook)
 
 [Training](https://github.com/DPBandA/job-management-tracking-system/wiki/Training)
 
