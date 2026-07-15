@@ -1,5 +1,3 @@
-# JMTS Git Developer Handbook
-
 **Project:** Job Management Tracking System (JMTS)
 
 **Version:** 1.0
