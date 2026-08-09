@@ -24,6 +24,6 @@
 
 [Git Developer Handbook](https://github.com/DPBandA/job-management-tracking-system/wiki/JMTS-Git-Developer-Handbook)
 
-[Training](https://github.com/DPBandA/job-management-tracking-system/wiki/Training)
+[Basic Training](https://github.com/DPBandA/job-management-tracking-system/wiki/Training)
 
 </span>
