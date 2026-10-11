@@ -19,4 +19,4 @@ This is the term used to refer to a combination of data that is saved in the JMT
 A Job Sample refers to data entered into the JMTS for each sample of product(s) associated with a job.
 
 ## Organization
-This is the organization that is responsible for the job or subcontract. 
+This is the organization that is responsible for the job or subcontract....
