@@ -166,6 +166,29 @@ In the OpenLDAP Server Configuration section in Webmin, click the Generate SSL C
 
 NB: May have to add the JVM option: `--add-opens=java.naming/com.sun.jndi.ldap=ALL-UNNAMED` to the Payara application server if LDAP authentication fails.
 
+## Create the LDAP Directory Tree in Webmin
+
+After configuring the LDAP database suffix and administrator DN in Webmin, use the **Create Tree** link to create the initial directory tree for the configured domain, if it does not already exist.
+
+For example, the JMTS LDAP base DN is:
+
+`dc=dpbennett,dc=com,dc=jm`
+
+**Verify the directory tree before connecting JMTS:**
+
+```bash
+ldapsearch -x -LLL -H ldap://localhost \
+  -D "cn=admin,dc=dpbennett,dc=com,dc=jm" -W \
+  -b "dc=dpbennett,dc=com,dc=jm" \
+  -s base "(objectClass=*)" dn objectClass
+```
+
+The search should return the base DN and its object classes.
+
+**Troubleshooting:** If JMTS reports `javax.naming.NameNotFoundException` with LDAP error code 32 (`No Such Object`) when creating a user, verify that the configured base DN actually exists in the LDAP directory. A configured database suffix does not, by itself, guarantee that the corresponding directory entry exists.
+
+Do not recreate the database or delete existing entries before inspecting the LDAP configuration and contents.
+
 # Firewall
 Setting up a firewall on Ubuntu can be accomplished using the built-in firewall management tool called "UFW" (Uncomplicated Firewall). UFW provides a simplified interface for managing iptables, which is the default firewall management tool for Linux systems. Here's a step-by-step guide on how to set up a basic firewall using UFW on Ubuntu:
 
