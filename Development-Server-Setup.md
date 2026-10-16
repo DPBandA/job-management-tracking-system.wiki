@@ -147,28 +147,6 @@ sudo keytool -importkeystore -deststorepass changeit -destkeypass changeit -dest
 - Configure Payara to use the keystore by navigating to Configurations-> server-config ->HTTP Service -> Network Listeners - > http-listener-2 (listener 2 is for HTTPS). Select the SSL tab and set the keystore for "admin and server". Restart Payara. NB: If the SSL tab does not show for admin-listener run the code `asadmin set configs.config.server-config.network-config.protocols.protocol.admin-listener.ssl.cert-nickname=letsencypt`
 
 Secure the Payara application server using the documentation found [here](https://blog.payara.fish/securing-payara-server-with-custom-ssl-certificate).
-
-# LDAP Server
-Install and configure the LDAP Server using Webmin. 
-
-## Configuration
-
-Configure the server as follows as an example:
-
-`Root DN for LDAP database: dc=example,dc=com,dc=jm`
-
-`Administration login DN: cn=admin,dc=example,dc=com,dc=jm`
-
-The adminstrator password should be changed as necessary. Apply the changes when done.
-
-Create a tree with the distinguished name `dc=example,dc=com,dc=jm`. Apply the changes when done.
-
-NB: If an error message about Net::LDAP module comes up, select the link on the page to automatically install the module.
-
-In the OpenLDAP Server Configuration section in Webmin, click the Generate SSL Certificate button to secure the server with TLS.
-
-NB: You may have to add the JVM option: `--add-opens=java.naming/com.sun.jndi.ldap=ALL-UNNAMED` to the Payara application server if LDAP authentication fails.
-
 # Firewall
 Setting up a firewall on Ubuntu can be accomplished using the built-in firewall management tool called "UFW" (Uncomplicated Firewall). UFW provides a simplified interface for managing iptables, which is the default firewall management tool for Linux systems. Here's a step-by-step guide on how to set up a basic firewall using UFW on Ubuntu:
 
