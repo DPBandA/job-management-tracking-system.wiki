@@ -6,8 +6,6 @@
 
 [Development](https://github.com/DPBandA/job-management-tracking-system/wiki/Development)
 
-[Development Server Setup](https://github.com/DPBandA/job-management-tracking-system/wiki/Development-Server-Setup)
-
 [Production Server Setup](https://github.com/DPBandA/job-management-tracking-system/wiki/Production-Server)
 
 [Database Management](https://github.com/DPBandA/job-management-tracking-system/wiki/Database-Management)
